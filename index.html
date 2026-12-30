@@ -73,6 +73,15 @@ canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
 .mot{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,3fr);gap:26px}
 .mot .devs.three{grid-template-columns:repeat(3,minmax(0,1fr))}
 
+.fin{display:grid;grid-template-columns:300px minmax(0,1fr);gap:clamp(32px,6vw,90px);align-items:center}
+.fin .dev{width:100%}.fin .chk{margin-top:28px}
+.fin .vl{font-size:26px;line-height:1.3}
+.fin h5{font-size:15px;font-weight:600;margin:6px 0 0}
+.fin .cta{margin-top:0}
+.hi li{display:flex;justify-content:space-between;gap:10px;padding:9px 0;border-top:1px solid #c3dcd8;font-size:14px}
+.hi li[hidden]{display:none}.hi b{font-weight:600}
+.sub{margin-top:72px;font-size:28px}
+
 /* Dados do Censo */
 .cen{margin-top:18px;display:grid;gap:18px}
 .cen li div{display:flex;justify-content:space-between;gap:12px;align-items:baseline}
@@ -197,7 +206,7 @@ button.cta{cursor:pointer}
 
 /* Alertas */
 #alertas{background:var(--pale)}
-.tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:40px}
+.tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:40px}
 .tabs button{min-height:58px;padding:10px 16px;border:2px solid var(--deep);border-radius:10px;background:transparent;color:var(--deep);font:500 17px/1.25 Lexend,"Segoe UI",Arial,sans-serif;cursor:pointer}
 .tabs button[aria-pressed=true]{background:var(--deep);color:#fff}
 .inc{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);margin-top:14px;background:#fff;border-radius:14px;overflow:hidden}
@@ -299,7 +308,8 @@ footer a{display:inline-block;padding-block:4px;text-decoration:none}footer a:ho
  .res div{padding:12px}
  .add h3{flex-wrap:wrap;gap:2px 14px}
 }
-@media(max-width:900px){.mot{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:900px){.mot,.fin{grid-template-columns:minmax(0,1fr)}.fin>div:last-child{order:-1}.tabs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.tabs{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){nav .wrap{padding-right:22px}}
 @media(pointer:coarse),(max-width:600px){#sb{width:12px;pointer-events:none}#sb::before{inset:0 5px}#sb svg{left:0;width:12px;height:28px}}
 @media print{#sb{display:none}}
@@ -403,7 +413,7 @@ footer a{display:inline-block;padding-block:4px;text-decoration:none}footer a:ho
   <figure data-p="-.03"><div class="dev"><div class="sb">18:22</div><div class="b"><h4>Minha carteirinha</h4>
     <div class="card"><div><b>Ana, Linha Universitária</b><br><small>Embarque na Praça Central</small></div><svg viewBox="0 0 21 21" role="img" aria-label="Código ilustrativo"><path fill-rule="evenodd" fill="#052f33" d="M12 0h1v1h-1zM9 2h1v1h-1zM12 2h1v1h-1zM8 3h1v1h-1zM12 3h1v1h-1zM8 4h1v1h-1zM9 4h1v1h-1zM8 5h1v1h-1zM11 5h1v1h-1zM12 5h1v1h-1zM10 6h1v1h-1zM11 6h1v1h-1zM8 7h1v1h-1zM9 7h1v1h-1zM11 7h1v1h-1zM0 8h1v1h-1zM1 8h1v1h-1zM2 8h1v1h-1zM5 8h1v1h-1zM6 8h1v1h-1zM7 8h1v1h-1zM8 8h1v1h-1zM9 8h1v1h-1zM12 8h1v1h-1zM14 8h1v1h-1zM15 8h1v1h-1zM17 8h1v1h-1zM19 8h1v1h-1zM20 8h1v1h-1zM0 9h1v1h-1zM1 9h1v1h-1zM3 9h1v1h-1zM5 9h1v1h-1zM6 9h1v1h-1zM8 9h1v1h-1zM13 9h1v1h-1zM16 9h1v1h-1zM1 10h1v1h-1zM2 10h1v1h-1zM3 10h1v1h-1zM5 10h1v1h-1zM6 10h1v1h-1zM7 10h1v1h-1zM8 10h1v1h-1zM10 10h1v1h-1zM11 10h1v1h-1zM14 10h1v1h-1zM16 10h1v1h-1zM17 10h1v1h-1zM18 10h1v1h-1zM0 11h1v1h-1zM1 11h1v1h-1zM3 11h1v1h-1zM5 11h1v1h-1zM10 11h1v1h-1zM11 11h1v1h-1zM13 11h1v1h-1zM15 11h1v1h-1zM20 11h1v1h-1zM1 12h1v1h-1zM3 12h1v1h-1zM4 12h1v1h-1zM6 12h1v1h-1zM8 12h1v1h-1zM13 12h1v1h-1zM19 12h1v1h-1zM20 12h1v1h-1zM9 13h1v1h-1zM11 13h1v1h-1zM14 13h1v1h-1zM18 13h1v1h-1zM8 14h1v1h-1zM9 14h1v1h-1zM10 14h1v1h-1zM15 14h1v1h-1zM16 14h1v1h-1zM17 14h1v1h-1zM8 15h1v1h-1zM10 15h1v1h-1zM11 15h1v1h-1zM13 15h1v1h-1zM15 15h1v1h-1zM17 15h1v1h-1zM18 15h1v1h-1zM19 15h1v1h-1zM11 16h1v1h-1zM12 16h1v1h-1zM15 16h1v1h-1zM16 16h1v1h-1zM17 16h1v1h-1zM8 17h1v1h-1zM9 17h1v1h-1zM11 17h1v1h-1zM12 17h1v1h-1zM13 17h1v1h-1zM17 17h1v1h-1zM18 17h1v1h-1zM20 17h1v1h-1zM9 18h1v1h-1zM10 18h1v1h-1zM12 18h1v1h-1zM13 18h1v1h-1zM14 18h1v1h-1zM15 18h1v1h-1zM18 18h1v1h-1zM19 18h1v1h-1zM8 19h1v1h-1zM9 19h1v1h-1zM15 19h1v1h-1zM16 19h1v1h-1zM17 19h1v1h-1zM18 19h1v1h-1zM19 19h1v1h-1zM20 19h1v1h-1zM9 20h1v1h-1zM11 20h1v1h-1zM12 20h1v1h-1zM13 20h1v1h-1zM15 20h1v1h-1zM18 20h1v1h-1zM19 20h1v1h-1zM20 20h1v1h-1zM0 0h7v7h-7zM1 1v5h5v-5zM2 2h3v3h-3zM14 0h7v7h-7zM15 1v5h5v-5zM16 2h3v3h-3zM0 14h7v7h-7zM1 15v5h5v-5zM2 16h3v3h-3z"/></svg></div>
     <div class="bx"><small>Mensalidade do mês</small><br><b>Vence dia 10</b></div><div class="cta">Pagar com Pix</div></div></div>
-   <figcaption><h3>Embarcar e pagar</h3><p>Código para embarque e Pix quando a linha é paga. Em breve.</p></figcaption></figure>
+   <figcaption><h3>Embarcar e pagar</h3><p>Código para embarque e Pix quando a linha é paga.</p></figcaption></figure>
  </div>
 </div></section>
 
@@ -452,7 +462,7 @@ footer a{display:inline-block;padding-block:4px;text-decoration:none}footer a:ho
 <section id="alertas"><div class="wrap">
  <h2>Quando algo sai do previsto, todos ficam sabendo</h2>
  <p class="lead">O sistema percebe o problema, avisa quem precisa agir e mostra a solução mais rápida. Escolha um caso para ver.</p>
- <div class="tabs" role="group" aria-label="Escolha um imprevisto"><button type="button" id="a0">O ônibus saiu da rota</button><button type="button" id="a1">O aluno ficou no ponto</button><button type="button" id="a2">O aluno vai se atrasar</button></div>
+ <div class="tabs" role="group" aria-label="Escolha um imprevisto"><button type="button" id="a0">O ônibus saiu da rota</button><button type="button" id="a1">O aluno ficou no ponto</button><button type="button" id="a2">O aluno vai se atrasar</button><button type="button" id="a3">O ônibus quebrou</button></div>
  <div class="inc"><div class="mp"><canvas id="mI" role="img"></canvas></div><div class="tx" id="inc" aria-live="polite"></div></div>
  <p class="note" style="margin-top:18px">Simulação ilustrativa. Cada linha define o tempo de espera e quem recebe os alertas. No prezinho, os avisos vão para o responsável.</p>
 </div></section>
@@ -461,6 +471,17 @@ footer a{display:inline-block;padding-block:4px;text-decoration:none}footer a:ho
  <h2>O que mais vem no aplicativo</h2>
  <p class="lead">Recursos para o dia a dia da linha. Os marcados com “Em breve” chegam depois do lançamento.</p>
  <ul class="add" id="add"></ul>
+</div></section>
+
+<section id="quebra"><div class="wrap two" style="align-items:start">
+ <div><h2>Se o ônibus quebrar, o plano já está pronto</h2><p class="lead">Ninguém procura telefone de outro motorista com a turma parada na estrada. A solução é combinada antes e fica guardada no sistema.</p></div>
+ <ul class="chk">
+  <li><b>Antes: a linha cadastra o plano B</b>Veículos reservas, motoristas parceiros, lugares de cada um e quem pode autorizar a troca.</li>
+  <li><b>Na hora: a troca leva a lista junto</b>O novo motorista recebe a rota, as paradas que faltam e quem já embarcou.</li>
+  <li><b>Na troca: todos são conferidos</b>A lista é marcada de novo no segundo veículo, para ninguém ficar para trás.</li>
+  <li><b>Sem veículo disponível: a decisão é rápida</b>Quem organiza a linha cancela a viagem com um toque, e os alunos são avisados a tempo de buscar outra opção. Quem está a bordo segue acompanhado até ter como ir embora.</li>
+  <li><b>Depois: fica registrado</b>Horário, motivo e tempo até a solução. Se a viagem paga não aconteceu, o crédito ou a devolução segue a regra da linha.</li>
+ </ul>
 </div></section>
 
 <section id="para-motorista" class="deep"><div class="wrap two" style="align-items:start">
@@ -487,11 +508,24 @@ footer a{display:inline-block;padding-block:4px;text-decoration:none}footer a:ho
 </div></section>
 
 <section id="custeio"><div class="wrap">
- <h2>Funciona com transporte gratuito ou pago</h2>
- <p class="lead">Cada linha escolhe como funciona. A cobrança pelo aplicativo chega em breve. Os pagamentos passam por uma instituição autorizada, e o aplicativo não guarda o seu dinheiro.</p>
+ <div class="fin"><div class="dev"><div class="sb">19:40</div><div class="b"><h4>Pagamentos</h4>
+   <div class="bx" id="pgb"><small>Mensalidade de janeiro</small><br><b class="vl">R$ 150,00</b><br><span id="pgs">Vence dia 10</span></div>
+   <button class="cta" type="button" id="pgo">Pagar com Pix</button>
+   <h5>Histórico</h5>
+   <ul class="hi"><li id="pgn" hidden><span>Janeiro</span><b>Pago</b></li><li><span>Dezembro</span><b>Pago</b></li><li><span>Novembro</span><b>Pago</b></li><li><span>Diária, 22 de outubro</span><b>Pago</b></li></ul></div></div>
+  <div><h2>O estudante cuida dos pagamentos pelo aplicativo</h2>
+   <p class="lead">Mensalidade, diária, recibos e vencimentos ficam no mesmo lugar em que ele confirma a viagem. Toque em “Pagar com Pix” para testar.</p>
+   <ul class="chk">
+    <li><b>Paga sem sair do aplicativo</b>O Pix é gerado na hora, e a confirmação aparece sozinha, sem mandar comprovante no grupo.</li>
+    <li><b>Não esquece o vencimento</b>Um lembrete chega alguns dias antes e outro no dia.</li>
+    <li><b>Encontra tudo no histórico</b>Pagamentos, recibos e créditos de viagens que não aconteceram.</li>
+    <li><b>O motorista só acompanha</b>Ele vê quem está em dia. O que fazer com atrasos é regra de cada linha.</li>
+   </ul></div></div>
+ <h3 class="sub">Funciona com transporte gratuito ou pago</h3>
+ <p class="lead">Cada linha escolhe o modelo. Os pagamentos passam por uma instituição autorizada, e o aplicativo não guarda o seu dinheiro. Valores da tela são ilustrativos.</p>
  <ul class="pay">
   <li><h3>Gratuito</h3><p>Para linhas que não cobram do aluno. A parte de pagamentos nem aparece no aplicativo.</p></li>
-  <li><h3>Mensalidade</h3><p>Pix todo mês, lembrete de vencimento e recibo. O motorista vê quem está em dia sem precisar cobrar no grupo.</p></li>
+  <li><h3>Mensalidade</h3><p>Um valor fixo por mês, pago por Pix, com lembrete de vencimento e recibo.</p></li>
   <li><h3>Diária</h3><p>Para quem viaja de vez em quando. O lugar é reservado quando o pagamento é confirmado.</p></li>
  </ul>
 </div></section>
@@ -536,6 +570,8 @@ footer a{display:inline-block;padding-block:4px;text-decoration:none}footer a:ho
   <details open><summary>Já posso usar?</summary><p>O Rota Estudantil está em pré-lançamento. Toque em “Quero usar na minha linha” para entrar na lista e ser avisado quando ela puder começar.</p></details>
   <details><summary>Quanto custa?</summary><p>Os valores serão divulgados no lançamento. O preço do transporte continua sendo combinado com quem oferece a linha.</p></details>
   <details><summary>O ônibus me espera na volta?</summary><p>Espera até o limite que a sua linha definir. Você vê o horário de saída no aplicativo e pode avisar se a aula atrasar.</p></details>
+  <details><summary>Como eu pago?</summary><p>Pelo próprio aplicativo, com Pix. Você vê o vencimento, recebe lembrete e guarda os recibos no histórico. Se a sua linha for gratuita, essa parte não aparece.</p></details>
+  <details><summary>E se o ônibus quebrar?</summary><p>Você recebe um aviso com a solução: outro veículo e o novo horário, ou o cancelamento da viagem. A linha cadastra antes os veículos reservas, para a troca ser rápida.</p></details>
   <details><summary>Serve só para ônibus?</summary><p>Não. Vans e micro-ônibus também podem usar, desde que façam um trajeto regular com estudantes.</p></details>
   <details><summary>O motorista vai saber onde eu estou o tempo todo?</summary><p>Não. Ele vê o seu ponto de embarque. Você só compartilha a sua posição se quiser, perto da hora do embarque, e isso desliga sozinho.</p></details>
   <details><summary>E se eu esquecer de confirmar?</summary><p>Quem usa todos os dias pode deixar a presença automática e avisar só quando faltar. Quem usa às vezes recebe um lembrete antes do horário limite.</p></details>
@@ -596,11 +632,17 @@ const INC=[
  m:[['Aluno','Quanto tempo você precisa?','O app responde na hora se o ônibus consegue esperar.',['2 min','5 min','Não vou mais'],1],
   ['Motorista, por voz','Bruno chega em 2 min. Pode esperar.','Passou do limite, o app libera a saída sem o motorista precisar decidir sozinho.'],
   ['Aluno, se precisar de mais tempo','Não dá para esperar 5 min. Encontre o ônibus no Mercado às 18h29.','Os outros alunos veem a nova previsão, sem saber quem se atrasou.',['Vou para o Mercado']]],
- w:'o aluno avisa que vai se atrasar ou não aparece quando o ônibus chega. O limite de espera é igual para todos, para não prejudicar quem está nas próximas paradas.'}];
+ w:'o aluno avisa que vai se atrasar ou não aparece quando o ônibus chega. O limite de espera é igual para todos, para não prejudicar quem está nas próximas paradas.'},
+{alt:'Mapa 3D: o ônibus parou antes da Praça Central e outro veículo está a caminho',
+ dev:[[0,9],[0,6],[3,6],[3,4.7]],tags:g=>[[3,3,1.6,'Praça Central','#052f33','#fff']].concat(g>.93?[[3,4.7,2.2,'Ônibus parado','#e2553f','#fff',.8],[6,6,1.5,'Reserva chega 18h41','#2fc4b2','#052f33']]:[]),
+ m:[['Motorista, com o veículo parado em local seguro','O que aconteceu?','Um toque avisa todo mundo. Em caso de acidente, a tela mostra primeiro os botões para ligar 192, 193 e 190.',['Pane','Pneu','Acidente'],1],
+  ['Quem organiza a linha','10 alunos a bordo e 26 nos pontos: escolha a solução','O painel mostra só os veículos com lugares suficientes e quanto tempo cada um leva.',['Enviar reserva, 18h41','Dividir entre linhas','Cancelar a viagem']],
+  ['Alunos','O ônibus teve uma pane. Outro veículo chega às 18h41.','Quem está a bordo vê onde aguardar. Quem está no ponto escolhe esperar ou desistir da viagem.',['Vou esperar','Não vou mais']]],
+ w:'o motorista avisa, ou o ônibus fica parado por mais de 5 minutos fora de uma parada. Se o motorista não responder, quem organiza a linha é avisado para ligar.'}];
 let ik=0,it0=0;
-function incident(k){ik=k;it0=performance.now();[0,1,2].forEach(i=>$('a'+i).setAttribute('aria-pressed',i===k));$('mI').setAttribute('aria-label',INC[k].alt);
+function incident(k){ik=k;it0=performance.now();[0,1,2,3].forEach(i=>$('a'+i).setAttribute('aria-pressed',i===k));$('mI').setAttribute('aria-label',INC[k].alt);
  $('inc').innerHTML=INC[k].m.map(([q,t,d,c,hot])=>'<div class="nt1'+(hot?' hot':'')+'"><small>'+q+'</small><b>'+t+'</b>'+d+(c?'<div class="chips">'+c.map(x=>'<span>'+x+'</span>').join('')+'</div>':'')+'</div>').join('')+'<p class="why"><b>Quando dispara:</b> '+INC[k].w+'</p>'}
-[0,1,2].forEach(i=>$('a'+i).addEventListener('click',()=>{incident(i);ask()}));incident(0);
+[0,1,2,3].forEach(i=>$('a'+i).addEventListener('click',()=>{incident(i);ask()}));incident(0);
 
 $('add').innerHTML=[
 ['Carteirinha digital','Em breve','Um QR code no celular ou impresso agiliza o embarque e evita uso indevido da vaga.'],
@@ -798,6 +840,9 @@ for(const a of document.querySelectorAll('[data-wa]')){const go=()=>{a.href='htt
  b.addEventListener('pointermove',e=>{if(off!==null)to(e)});
  for(const n of['pointerup','pointercancel'])b.addEventListener(n,()=>{off=null;b.classList.remove('drag')});
  addEventListener('scroll',put,{passive:true});addEventListener('resize',put);new ResizeObserver(put).observe(document.body);put()}
+
+// Tela de pagamento de demonstração
+$('pgo').addEventListener('click',()=>{const p=$('pgn').hidden;$('pgn').hidden=!p;$('pgs').textContent=p?'Pago agora. Recibo no histórico.':'Vence dia 10';$('pgo').textContent=p?'Desfazer o teste':'Pagar com Pix';$('pgo').classList.toggle('ok',p)});
 
 // Mensagem para copiar
 $('copy').addEventListener('click',async()=>{
